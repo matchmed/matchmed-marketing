@@ -310,7 +310,7 @@ function PracticesSection() {
             Hiring? Physicians are already researching your practice.
           </h2>
           <p style={{ fontSize: 15, color: S.mid, lineHeight: 1.75, margin: 0 }}>
-            Claim your free profile to correct your information, post openings, and talk to candidates directly, without recruiter fees.
+            Claim your free profile to correct your information and talk to candidates directly, without recruiter fees.
           </p>
         </div>
         <a
